@@ -16,14 +16,14 @@ html[data-design="taller"] .feature-photo>img{height:241.5095%!important;top:-14
 .richard-photo{aspect-ratio:360/470;max-width:360px}
 html[data-design="taller"] .richard-photo>img{height:136.1703%!important;top:-36.1703%}
 .richard-portrait figcaption{font:12px/1.5 Arial,sans-serif;color:var(--muted);padding-top:10px}
-html[data-design="taller"] #modelos>.models:first-of-type>.model>.product-photo{grid-column:1;grid-row:1/9;align-self:center;width:100%;aspect-ratio:719/610}
+html[data-design="taller"] #modelos .model>.product-photo{grid-column:1;grid-row:1/9;align-self:center;width:100%;aspect-ratio:719/610}
 html[data-design="taller"] .product-photo>img{height:209.8361%!important;top:-58.1967%}
 html[data-design="taller"] .custom-photo{aspect-ratio:1383/1669;width:100%;max-width:470px;margin:auto}
 html[data-design="taller"] .custom-photo>img{height:125.1648%!important;top:-25.1648%}
-@media(max-width:750px){.localized-image-heading{min-height:145px;padding:22px}.localized-image-heading strong{font-size:24px}.localized-image-heading span{font-size:19px}.localized-feature-visual{flex-direction:column;align-items:stretch;gap:18px}.feature-photo{width:100%;max-width:100%}.feature-image-heading{font-size:23px}html[data-design="taller"] #modelos>.models:first-of-type>.model>.product-photo{flex-shrink:0;margin-bottom:25px}}
-html[data-design="taller"] #modelos>.models:first-of-type>.model>.product-photo-karmen{aspect-ratio:719/570}
+@media(max-width:750px){.localized-image-heading{min-height:145px;padding:22px}.localized-image-heading strong{font-size:24px}.localized-image-heading span{font-size:19px}.localized-feature-visual{flex-direction:column;align-items:stretch;gap:18px}.feature-photo{width:100%;max-width:100%}.feature-image-heading{font-size:23px}html[data-design="taller"] #modelos .model>.product-photo{flex-shrink:0;margin-bottom:25px}}
+html[data-design="taller"] #modelos .model>.product-photo-karmen{aspect-ratio:719/570}
 html[data-design="taller"] .product-photo-karmen>img{height:224.5614%!important;top:-64.0351%}
-html[data-design="taller"] #modelos>.models:first-of-type>.model>.product-photo-peter{aspect-ratio:719/600}
+html[data-design="taller"] #modelos .model>.product-photo-peter{aspect-ratio:719/600}
 html[data-design="taller"] .product-photo-peter>img{height:213.3334%!important;top:-62.5%}
-html[data-design="taller"] #modelos>.models:first-of-type>.model>.product-photo-lola{aspect-ratio:719/525}
+html[data-design="taller"] #modelos .model>.product-photo-lola{aspect-ratio:719/525}
 html[data-design="taller"] .product-photo-lola>img{height:243.8096%!important;top:-74.2858%}
