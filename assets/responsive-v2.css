@@ -1,0 +1,97 @@
+
+/* Adaptación común: teléfonos compactos, tablets, escritorio y zoom. */
+html{scroll-padding-top:24px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-width:0}img,svg{max-width:100%}img{vertical-align:middle}
+main,section,article,.copy,.art,.hero-text,.hero-photo,.contact-info,.banner-tools,.theme-control,.sound-control,.instagram-card-body,.personalizaciones-texto,.personalizaciones-foto{min-width:0}
+h1,h2,h3,p,summary,.button,.eyebrow,.photo-caption{overflow-wrap:break-word}
+.button{white-space:normal;text-align:center;max-width:100%;min-height:44px}
+nav a,.theme-options button{min-height:44px;display:inline-flex;align-items:center}
+.theme-options{max-width:100%}.theme-options button{justify-content:center}
+.sound-button,.social-button{min-height:48px}
+section[id]{scroll-margin-top:24px}
+.comparison-scroll{width:100%;min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-bottom:8px}
+.comparison-scroll:focus-visible{outline:2px solid var(--red-text,#ad4b2e);outline-offset:4px}
+.comparison-hint{font:12px/1.6 Arial;color:var(--muted,#71695f);margin:12px 0 0;display:none}
+.social-buttons{min-width:0}.social-buttons a{min-width:0}
+.contact-details{overflow-wrap:anywhere}
+#promo{max-height:calc(100dvh - 32px);max-height:calc(100svh - 32px);overflow-y:auto;overscroll-behavior:contain}
+#promo-close{min-width:44px;min-height:44px;top:3px!important;right:3px!important}
+.floating-wa{bottom:max(16px,env(safe-area-inset-bottom));right:max(16px,env(safe-area-inset-right))}
+@media(min-width:1800px){html:not([data-design="taller"]) header,html:not([data-design="taller"]) main,html:not([data-design="taller"]) .brand-strip,html:not([data-design="taller"]) footer{max-width:1800px;margin-left:auto;margin-right:auto}html[data-design="taller"] .page-shell{max-width:1800px}.instagram-gallery>a>img{max-height:680px!important}.section{padding-left:clamp(70px,8vw,150px);padding-right:clamp(70px,8vw,150px)}}
+@media(min-width:751px) and (max-width:1100px){
+html:not([data-design="taller"]) .models{grid-template-columns:repeat(2,minmax(0,1fr))}
+html:not([data-design="taller"]) .hero{grid-template-columns:1fr 1fr;min-height:560px}
+html:not([data-design="taller"]) .copy{padding:45px 7%}
+html:not([data-design="taller"]) h1{font-size:clamp(46px,6.7vw,74px)!important;letter-spacing:-.04em!important}
+html:not([data-design="taller"]) .art{padding:25px}
+html:not([data-design="taller"]) .intro{gap:5%}
+html:not([data-design="taller"]) h2{font-size:clamp(33px,4.2vw,48px)!important}
+html:not([data-design="taller"]) .contact{gap:30px}
+html[data-design="taller"] h1{font-size:clamp(43px,5.4vw,65px)!important;letter-spacing:-.04em!important}
+html[data-design="taller"] .models:not(:first-of-type){grid-template-columns:1fr}
+html[data-design="taller"] .intro,html[data-design="taller"] .personalizaciones,html[data-design="taller"] .contact{grid-template-columns:1fr;gap:30px}
+html[data-design="taller"] #modelos>.models:first-of-type>.model{column-gap:22px;grid-template-columns:42% minmax(0,1fr);padding:20px}
+html[data-design="taller"] #modelos>.models:first-of-type>.model h3{font-size:36px}
+html[data-design="taller"] #modelos>.models:first-of-type>.model .button{width:100%;padding:12px 10px}
+html[data-design="taller"] .contact h2{font-size:48px}
+}
+@media(max-width:750px){
+header{gap:14px!important;padding:18px 6%!important;align-items:center}
+header nav{gap:4px 16px!important;justify-content:flex-end}
+nav a{font-size:11px!important;line-height:1.5}
+html:not([data-design="taller"]) .hero{grid-template-columns:1fr!important}
+html:not([data-design="taller"]) .hero .copy{padding:42px 8% 24px!important}
+h1{font-size:clamp(42px,12vw,76px)!important;line-height:1.04!important;letter-spacing:-.045em!important;max-width:100%}
+html[data-design="escenario"] h1{font-size:clamp(46px,14vw,84px)!important}
+h2,.contact h2{font-size:clamp(30px,8.5vw,46px)!important;line-height:1.14!important;letter-spacing:-.035em!important}
+.section{padding:48px 6%!important}
+.models,.intro,.personalizaciones,.contact{grid-template-columns:minmax(0,1fr)!important}
+.models{gap:24px!important}
+.model>img{height:auto!important;aspect-ratio:9/16;max-height:600px!important;object-fit:contain!important}
+.model .button{font-size:11px!important;width:100%!important}
+.instagram-gallery>a:last-child{max-width:none!important;grid-column:auto!important}
+.instagram-card-body{padding:22px!important}
+.instagram-card-body h3{font-size:25px!important}
+.instagram-card-body p{font-size:15px!important}
+.instagram-destacado a{gap:18px;padding:16px}
+.instagram-destacado span{font-size:clamp(18px,5vw,25px)!important;min-width:0}
+.prestaciones-grid{grid-template-columns:1fr!important}
+.comparison-hint{display:block}
+.contact{display:grid!important;padding:48px 6% 65px!important;gap:28px!important}
+.contact-info{width:100%;max-width:none!important}
+.contact-info p{max-width:none!important}
+footer{gap:24px;padding-bottom:96px!important}
+.personalizaciones-foto img,.intro img{height:auto!important;max-height:520px!important;object-fit:contain}
+.brand-strip .brand-identity strong{font-size:clamp(21px,6vw,29px)}
+.theme-control{gap:10px}.theme-options button{padding:8px 11px}
+.sound-buttons{flex-wrap:wrap}.sound-button{flex:1 1 120px}
+#promo{padding:42px 22px 26px!important}
+#promo h2{font-size:clamp(30px,9vw,40px)!important}
+#promo p{font-size:15px}
+#promo .button{width:100%}
+html[data-design="taller"] .studio-rail{position:static;display:grid;grid-template-columns:68px minmax(0,1fr);width:auto;height:auto;gap:16px;padding:14px 6%}
+html[data-design="taller"] .studio-rail>a{width:68px}
+html[data-design="taller"] .studio-rail nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px;min-width:0}
+html[data-design="taller"] .studio-rail nav a{white-space:normal;overflow-wrap:break-word;min-width:0;font-size:10px!important}
+html[data-design="taller"] .hero-text{padding:36px 8%}
+html[data-design="taller"] .hero-photo>img{width:100%;height:auto;max-height:520px;min-height:0;object-fit:contain}
+html[data-design="taller"] .studio-top{line-height:1.6}
+html[data-design="taller"] .hero-secondary{min-height:44px;display:flex;align-items:center}
+}
+@media(max-width:380px){
+html:not([data-design="taller"]) header{display:grid;grid-template-columns:1fr;justify-items:center}
+html:not([data-design="taller"]) header nav{justify-content:center;gap:2px 14px!important}
+header .brand img{width:65px!important;height:82px!important}
+.brand-strip .brand-identity{gap:14px}.brand-strip .brand-identity img{width:72px;height:90px}
+.brand-strip .brand-identity p{font-size:9px;letter-spacing:.6px}
+.theme-control{justify-content:flex-start!important}.theme-options{width:100%}.theme-options button{flex:1;padding:8px 7px!important;font-size:11px!important}
+.social-buttons{gap:10px}.social-buttons .social-button{padding:12px 8px;gap:7px}.social-button svg{width:20px;height:20px}
+html[data-design="taller"] .studio-rail{grid-template-columns:56px minmax(0,1fr);gap:12px}.studio-rail>a{width:56px!important}
+.photo-caption{font-size:8px;line-height:1.7}
+}
+@media(max-height:500px) and (orientation:landscape){#promo{max-height:calc(100dvh - 20px);padding:32px 24px 20px!important}#promo h2{font-size:28px!important;margin:12px 0!important}#promo p{font-size:13px;line-height:1.5;margin:10px 0}#promo .button{margin-top:5px}.studio-rail{overflow-y:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+.floating-wa{display:inline-flex;align-items:center;justify-content:center;gap:8px}.floating-wa>svg{width:22px;height:22px;flex-shrink:0}.floating-wa .floating-label{line-height:1.4}
+@media(max-width:600px){.floating-wa{width:48px!important;height:48px!important;min-height:48px;min-width:48px;padding:0!important;border-radius:50%!important}.floating-wa .floating-label{display:none}.floating-wa>svg{width:27px;height:27px}}
+@media(max-width:380px){html[data-design="taller"] .studio-rail nav a{display:block;overflow-wrap:anywhere;padding:10px 0;line-height:1.5}}
