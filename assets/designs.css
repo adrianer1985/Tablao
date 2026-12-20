@@ -1,0 +1,73 @@
+
+/* Cada boceto conserva su identidad al cambiar de apariencia. */
+html[data-design="original"][data-theme="light"]{--surface:#f2e7d5;--surface-alt:#e8d6b8;--card:#faf2e5;--ink:#33251c;--muted:#735744;--line:#c8ab84;--red:#ad4b2e;--red-text:#a13d25}
+html[data-design="original"][data-theme="dark"]{--surface:#241c16;--surface-alt:#34271c;--card:#30241a;--ink:#faeddb;--muted:#d0b596;--line:#745439;--red:#b85031;--red-text:#f2a67b}
+html[data-design="atelier"][data-theme="light"]{--surface:#fffefa;--surface-alt:#f4efe7;--card:#fff;--ink:#30272c;--muted:#77656d;--line:#e1d5d9;--red:#79082d;--red-text:#79082d}
+html[data-design="atelier"][data-theme="dark"]{--surface:#231a21;--surface-alt:#30212d;--card:#2a1e27;--ink:#fff5ee;--muted:#d2b9c9;--line:#654658;--red:#a52654;--red-text:#f1a4c2}
+html[data-design="escenario"][data-theme="light"]{--surface:#ececec;--surface-alt:#dedede;--card:#fff;--ink:#101010;--muted:#505050;--line:#aaa;--red:#d90024;--red-text:#c60020}
+html[data-design="escenario"][data-theme="dark"]{--surface:#080808;--surface-alt:#171717;--card:#121212;--ink:#fff;--muted:#bcbcbc;--line:#444;--red:#ed002b;--red-text:#ff667e}
+/* Original: madera, terracota y una composición clásica. */
+html[data-design="original"] .hero{background:#33251d;color:#fff0d9;border:0;border-radius:0;margin:0;min-height:660px}
+html[data-design="original"] .copy p{color:#ddc8ab}
+html[data-design="original"] .hero .eyebrow{color:#d8aa7b}
+html[data-design="original"] h1 em{color:#ee946f}
+html[data-design="original"] h1{font-family:Georgia,serif;letter-spacing:-3px;font-size:clamp(62px,7vw,100px)}
+html[data-design="original"] .art{padding:40px;background:radial-gradient(ellipse,#93643a55,transparent 70%)}
+html[data-design="original"] .art img.portada-producto{width:93%!important;border:8px solid #b19168;box-shadow:18px 22px 0 #0003;transform:rotate(3deg)!important}
+html[data-design="original"] .model{border:0;border-top:3px solid #ae7048;padding:22px 0;background:transparent;box-shadow:none;border-radius:0}
+html[data-design="original"] .model h3{font:32px Georgia}
+html[data-design="original"] .contact{background:#a34a2e}
+html[data-design="original"] .button{border-radius:0}
+/* Atelier: asymétrie éditoriale, courbes et accents bordeaux. */
+html[data-design="atelier"] header{padding:26px 8%;border-bottom:1px solid var(--line)}
+html[data-design="atelier"] .hero{background:var(--surface);margin:38px 6%;border-radius:0;grid-template-columns:1.2fr 1fr;min-height:640px;border:0;overflow:visible}
+html[data-design="atelier"] .copy{padding:40px 6% 40px 0}
+html[data-design="atelier"] h1{font:normal clamp(60px,6.6vw,102px)/1.07 Georgia,serif;letter-spacing:-5px}
+html[data-design="atelier"] h1 em{color:var(--red-text)}
+html[data-design="atelier"] .art{padding:24px 0 24px 10%;background:var(--surface-alt);border-radius:220px 220px 4px 4px}
+html[data-design="atelier"] .art img.portada-producto{width:105%!important;max-width:105%;transform:rotate(-5deg)!important;border:12px solid var(--card);box-shadow:0 20px 50px #44203320;border-radius:3px}
+html[data-design="atelier"] .strip{font:italic 20px Georgia;background:transparent;margin:0 8%;padding:28px 0;border-block:1px solid var(--line)}
+html[data-design="atelier"] h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:-2px}
+html[data-design="atelier"] .model{border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 15px 40px #44203308}
+html[data-design="atelier"] .model h3{font:38px Georgia;color:var(--red-text)}
+html[data-design="atelier"] .model>img{border-radius:140px 140px 4px 4px}
+html[data-design="atelier"] .button{border-radius:32px;background:var(--red)}
+html[data-design="atelier"] #comparativa{border-radius:28px;margin:20px 6%;padding:65px 4%}
+html[data-design="atelier"] .contact{background:#79082d;border-radius:120px 0 0 0}
+/* Escenario: contraste noir/rouge et typographie d'affiche. */
+html[data-design="escenario"] header{background:#080808;color:white;border:0;padding:16px 7%}
+html[data-design="escenario"] header .brand{background:white;border-radius:0;padding:4px 10px}
+html[data-design="escenario"] .hero{background:#080808;color:white;grid-template-columns:1fr 1fr;min-height:720px;margin:0;border:0;border-radius:0;border-bottom:12px solid #df0027}
+html[data-design="escenario"] .copy{padding:65px 0 70px 14%;align-self:center}
+html[data-design="escenario"] h1{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(64px,7.8vw,116px);line-height:1;letter-spacing:-3px}
+html[data-design="escenario"] h1 em{color:#ff143d;font-style:normal}
+html[data-design="escenario"] .hero .eyebrow{color:#ff6b85;letter-spacing:4px}
+html[data-design="escenario"] .copy p{color:#d5d5d5}
+html[data-design="escenario"] .art{padding:40px 12% 40px 5%;background:#df0027;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}
+html[data-design="escenario"] .art img.portada-producto{width:100%!important;border:0;box-shadow:15px 15px 0 #080808;transform:none!important}
+html[data-design="escenario"] .strip{background:#df0027;color:white;font:700 12px Arial;letter-spacing:3px;text-transform:uppercase;border:0;margin:0;padding:24px 7%}
+html[data-design="escenario"] h2{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(38px,4.7vw,72px);line-height:1.08;letter-spacing:0}
+html[data-design="escenario"] .brand-strip{border-bottom:4px solid #df0027}
+html[data-design="escenario"] .model{border:0;border-left:4px solid #df0027;border-radius:0;padding:22px;background:var(--card);box-shadow:none}
+html[data-design="escenario"] .model h3{font:900 36px Arial;text-transform:uppercase}
+html[data-design="escenario"] .button{border-radius:0;background:#df0027;letter-spacing:1.5px}
+html[data-design="escenario"] .contact{border-radius:0;background:#df0027}
+html[data-design="escenario"] .floating-wa{background:#df0027;color:white;border-radius:0}
+html[data-design="escenario"] .prestaciones-grid article{border-top:5px solid #df0027}
+@media(max-width:750px){
+html[data-design="original"] .hero,html[data-design="atelier"] .hero,html[data-design="escenario"] .hero{grid-template-columns:1fr;min-height:0}
+html[data-design="original"] .copy{padding:55px 8% 20px}
+html[data-design="original"] .art{height:auto;min-height:0;padding:30px 12% 50px}
+html[data-design="atelier"] .hero{margin:28px 7% 38px}
+html[data-design="atelier"] .copy{padding:15px 0 30px}
+html[data-design="atelier"] h1{font-size:64px;letter-spacing:-3px}
+html[data-design="atelier"] .art{height:auto;min-height:0;padding:32px 10%;border-radius:160px 160px 4px 4px}
+html[data-design="atelier"] .art img.portada-producto{max-width:100%;width:100%!important}
+html[data-design="atelier"] .model{padding:20px}
+html[data-design="atelier"] .contact{border-radius:65px 0 0 0}
+html[data-design="escenario"] .copy{padding:50px 8% 35px}
+html[data-design="escenario"] h1{font-size:68px;letter-spacing:-2px}
+html[data-design="escenario"] .art{height:auto;min-height:0;padding:35px 13%;clip-path:none}
+html[data-design="escenario"] .strip{font-size:10px;letter-spacing:1px}
+html[data-design="escenario"] .contact h2{font-size:44px}
+}
