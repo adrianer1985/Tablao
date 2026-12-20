@@ -1,0 +1,13 @@
+/* Shared language navigation; long translated labels may wrap naturally. */
+html[data-design="taller"] .studio-top{flex-wrap:wrap;column-gap:24px;row-gap:16px}
+.studio-top>.language-switch{display:flex;align-items:center;gap:4px;flex-shrink:0;margin-left:auto;letter-spacing:1px}
+.language-switch a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:4px;color:var(--ink);font:700 11px/1.2 Arial,sans-serif;text-decoration:none}
+.language-switch a[aria-current="page"]{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.language-switch a:hover{outline:2px solid var(--red);outline-offset:2px}
+html:lang(en) .hero h1,html:lang(fr) .hero h1{font-size:clamp(48px,5.6vw,88px);letter-spacing:-3px}
+html:lang(en) .sound-buttons,html:lang(fr) .sound-buttons{flex-wrap:wrap}
+html:lang(en) .sound-button,html:lang(fr) .sound-button{white-space:normal;line-height:1.4;min-height:48px}
+html:lang(en) .model .button,html:lang(fr) .model .button{white-space:normal;text-align:center;max-width:100%;overflow-wrap:anywhere}
+html:lang(en) .prestaciones-grid strong,html:lang(fr) .prestaciones-grid strong{overflow-wrap:anywhere}
+@media(max-width:1050px){html[data-design="taller"] .studio-top>span{display:none}}
+@media(max-width:750px){html[data-design="taller"] .studio-top{justify-content:center}.studio-top>.language-switch{margin:0;justify-content:center;width:100%}html:lang(en) .hero h1,html:lang(fr) .hero h1{font-size:clamp(46px,13vw,72px);letter-spacing:-2px}html:lang(en) .studio-rail nav,html:lang(fr) .studio-rail nav{gap:4px 12px}}
