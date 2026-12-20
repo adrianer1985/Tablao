@@ -1,0 +1,29 @@
+/* Keep the original photographs; frame out baked-in captions and use real text. */
+.photo-window{position:relative;overflow:hidden;min-width:0;background:var(--card)}
+html[data-design="taller"] .photo-window>img{display:block;position:absolute;left:0;width:100%!important;max-width:none!important;max-height:none!important;margin:0!important;object-fit:fill!important;border:0!important}
+.localized-card-visual{width:100%;flex-shrink:0}
+.localized-image-heading{padding:24px;min-height:165px;background:var(--card);display:flex;flex-direction:column;justify-content:center;gap:7px;line-height:1.25;color:var(--ink)}
+.localized-image-heading strong{font:700 clamp(21px,2.1vw,30px)/1.2 Arial,sans-serif;overflow-wrap:break-word}
+.localized-image-heading span{font:600 clamp(17px,1.6vw,23px)/1.35 Arial,sans-serif;color:var(--red-text)}
+.gallery-photo{aspect-ratio:360/417}
+html[data-design="taller"] .gallery-photo>img{height:153.4772%!important;top:-53.4772%}
+.localized-feature-visual{display:flex;align-items:center;gap:22px;flex:1;min-width:0}
+.feature-photo{width:220px;max-width:45%;flex-shrink:0;aspect-ratio:512/265}
+html[data-design="taller"] .feature-photo>img{height:241.5095%!important;top:-141.5095%}
+.feature-image-heading{font:24px/1.3 Georgia,serif;color:var(--ink);margin:0;max-width:28ch}
+.instagram-destacado>a>span{display:none}
+.richard-portrait{margin:0}
+.richard-photo{aspect-ratio:360/470;max-width:360px}
+html[data-design="taller"] .richard-photo>img{height:136.1703%!important;top:-36.1703%}
+.richard-portrait figcaption{font:12px/1.5 Arial,sans-serif;color:var(--muted);padding-top:10px}
+html[data-design="taller"] #modelos>.models:first-of-type>.model>.product-photo{grid-column:1;grid-row:1/9;align-self:center;width:100%;aspect-ratio:719/610}
+html[data-design="taller"] .product-photo>img{height:209.8361%!important;top:-58.1967%}
+html[data-design="taller"] .custom-photo{aspect-ratio:1383/1669;width:100%;max-width:470px;margin:auto}
+html[data-design="taller"] .custom-photo>img{height:125.1648%!important;top:-25.1648%}
+@media(max-width:750px){.localized-image-heading{min-height:145px;padding:22px}.localized-image-heading strong{font-size:24px}.localized-image-heading span{font-size:19px}.localized-feature-visual{flex-direction:column;align-items:stretch;gap:18px}.feature-photo{width:100%;max-width:100%}.feature-image-heading{font-size:23px}html[data-design="taller"] #modelos>.models:first-of-type>.model>.product-photo{flex-shrink:0;margin-bottom:25px}}
+html[data-design="taller"] #modelos>.models:first-of-type>.model>.product-photo-karmen{aspect-ratio:719/570}
+html[data-design="taller"] .product-photo-karmen>img{height:224.5614%!important;top:-64.0351%}
+html[data-design="taller"] #modelos>.models:first-of-type>.model>.product-photo-peter{aspect-ratio:719/600}
+html[data-design="taller"] .product-photo-peter>img{height:213.3334%!important;top:-62.5%}
+html[data-design="taller"] #modelos>.models:first-of-type>.model>.product-photo-lola{aspect-ratio:719/525}
+html[data-design="taller"] .product-photo-lola>img{height:243.8096%!important;top:-74.2858%}
