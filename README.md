@@ -9,3 +9,5 @@ Bocetos de la web de Richard Jiménez.
 - assets/: imágenes locales.
 
 Para GitHub Pages: Settings → Pages → Deploy from a branch → main → / (root).
+
+- boceto-4-taller.html: nuevo diseño Taller vivo, en oliva y hueso.
