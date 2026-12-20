@@ -25,7 +25,7 @@ class FAQParser(HTMLParser):
 
 def graph(html, lang):
     parser=FAQParser();parser.feed(html)
-    models=[('Karmen',469,'150 × 100 cm','75 × 100 cm',13.5,'karmen.jpg'),('Peter',375,'120 × 100 cm','60 × 100 cm',11.3,'peter.jpg'),('Lola',239,'100 × 75 cm','50 × 75 cm',7.5,'lola.jpg')]
+    models=[('Karmen',398,'150 × 100 cm','75 × 100 cm',13.5,'karmen.jpg'),('Peter',316,'120 × 100 cm','60 × 100 cm',11.3,'peter.jpg'),('Lola',215,'100 × 75 cm','50 × 75 cm',7.5,'lola.jpg')]
     catalog=[]
     terms={
       'es':('Tablao flamenco plegable','Abierto','Cerrado','Tablero fenólico de abedul de 9 capas y 12 mm, con capa antideslizante.'),
