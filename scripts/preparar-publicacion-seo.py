@@ -83,6 +83,8 @@ for name in assets:
     dest=OUT/'assets'/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/'assets'/name,dest)
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nSitemap: '+DOMAIN+'/sitemap.xml\n')
 (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+url+'</loc></url>' for url in URLS.values())+'</urlset>\n')
+if (ROOT/'assets/favicon-tablao-v1.ico').is_file():
+    shutil.copyfile(ROOT/'assets/favicon-tablao-v1.ico', OUT/'favicon.ico')
 with zipfile.ZipFile(ROOT/'tablao-produccion-seo.zip','w',zipfile.ZIP_DEFLATED) as z:
     for p in OUT.rglob('*'):
         if p.is_file():z.write(p,p.relative_to(OUT))
